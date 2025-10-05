@@ -1,0 +1,7 @@
+.webmarker-highlight {
+  background-color: rgb(160, 0, 0);
+  /* font-weight: bold; */
+  display: inline;
+  pointer-events: auto;
+  color:black !important;
+}
